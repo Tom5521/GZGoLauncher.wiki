@@ -1,6 +1,6 @@
 ## [Home](https://github.com/Tom5521/GZGoLauncher/wiki/)
 
-## Compilation
+## [Compilation](compile-home)
 
 - [MacOS](compile-macos)
 
@@ -9,6 +9,8 @@
 - [Windows](compile-windows)
 
 ## Installation
+
+- [All plattaforms](install-all)
 
 - [MacOS](install-macos)
 
