@@ -1,8 +1,9 @@
+## [Home](https://github.com/Tom5521/GZGoLauncher/wiki/)
+
 ## Compilation
-- [Home](Compile)
 
-- [MacOS](https://github.com/Tom5521/GZGoLauncher/wiki/compile-macos)
+- [MacOS](compile-macos)
 
-- [Linux](https://github.com/Tom5521/GZGoLauncher/wiki/compile-linux)
+- [Linux](compile-linux)
 
-- [Windows](https://github.com/Tom5521/GZGoLauncher/wiki/compile-windows)
+- [Windows](compile-windows)
