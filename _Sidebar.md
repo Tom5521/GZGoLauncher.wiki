@@ -8,7 +8,7 @@
 
 - [Windows](compile-windows)
 
-## Installation
+## [Installation](install-home)
 
 - [All plattaforms](install-all)
 
