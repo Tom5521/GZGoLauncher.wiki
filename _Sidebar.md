@@ -7,3 +7,11 @@
 - [Linux](compile-linux)
 
 - [Windows](compile-windows)
+
+## Installation
+
+- [MacOS](install-macos)
+
+- [Linux](install-linux)
+
+- [Windows](install-windows)
