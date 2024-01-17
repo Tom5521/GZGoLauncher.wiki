@@ -1,5 +1,5 @@
 ## Compilation
-- [Home](https://github.com/Tom5521/GZGoLauncher/wiki/Compile)
+- [Home](Compile)
 
 - [MacOS](https://github.com/Tom5521/GZGoLauncher/wiki/compile-macos)
 
