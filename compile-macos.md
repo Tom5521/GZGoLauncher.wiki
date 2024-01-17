@@ -21,6 +21,7 @@ Instructions:
 Requirements:
 
 - Same as MacOS
+- [Fyne-Cross package](https://github.com/fyne-io/fyne-cross)
 
 Instructions:
 
