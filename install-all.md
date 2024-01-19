@@ -1,4 +1,4 @@
-# Installing on all plattaforms
+# Installing on all platforms
 
 This is compatible with all desktop platforms, Linux, MacOS, Windows, etc...
 

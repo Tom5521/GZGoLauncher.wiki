@@ -10,7 +10,7 @@
 
 ## [Installation](install-home)
 
-- [All plattaforms](install-all)
+- [All platforms](install-all)
 
 - [MacOS](install-macos)
 
