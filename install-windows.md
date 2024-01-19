@@ -13,7 +13,7 @@ when starting the app giving this error:
 So inside the zip comes a dll file to prevent it,
 if this error appears on your device, you can
 [patch](https://stackoverflow.com/a/74558951)
-the `C:\windows\System32opengl32.dll` or every time you move the
+the `C:\windows\System32\opengl32.dll` or every time you move the
 binary folder, move it with the dll file.
 
 If you don't get this error you are free to get rid of the dll file.
