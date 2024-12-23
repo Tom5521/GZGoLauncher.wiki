@@ -1,6 +1,6 @@
 # Compilation for linux
 
-The .tar.xz package will be in the `builds/` folder
+The .tar.xz package will be in the `./fyne-cross/dist/linux-amd64/GZGoLauncher.tar.xz` folder
 
 ## Native linux system
 
@@ -12,7 +12,7 @@ Requirements:
 
 Instructions:
 
-- Run `mage build:linux`
+- Run `just buid linux [your architecture]`
 
 ## Windows system
 
@@ -24,4 +24,4 @@ Requirements:
 Instructions:
 
 - Enter in WSL
-- Run `mage build:linux`
+- Run `just buid linux [your architecture]`
