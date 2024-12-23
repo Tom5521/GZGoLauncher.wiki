@@ -17,11 +17,13 @@ Instructions:
 - Run `mage build:defaultMac`
 
 ## Alternative way for all systems
+### Note: This thing is broken.
 
 Requirements:
 
-- Same as MacOS
+- Docker/Podman, etc.
 - [Fyne-Cross package](https://github.com/fyne-io/fyne-cross)
+- Mage
 
 Instructions:
 
