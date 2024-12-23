@@ -9,12 +9,11 @@ Requirements:
 - Fyne package
 - C compiler
 - Go compiler
-- Mage
-- Zip (To release the package)
+- Just
 
 Instructions:
 
-- Run `mage build:defaultMac`
+- Run `cp ./cmd/GZGoLauncher/* . && fyne package --os darwin --arch [your architecture] --release --icon ./assets/cacodemon.png && rm main.go FyneApp.toml`
 
 ## Alternative way for all systems
 ### Note: This thing is broken.
